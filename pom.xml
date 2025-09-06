@@ -13,11 +13,11 @@
     <relativePath/> <!-- lookup parent from repository -->
   </parent>
 
-  <groupId>com.eka</groupId>
-  <artifactId>crudtask</artifactId>
+  <groupId>com.yhoh</groupId>
+  <artifactId>pharmacy</artifactId>
   <version>0.0.1-SNAPSHOT</version>
-  <name>crudtask</name>
-  <description>Demo project for Spring Boot CRUD with MySQL</description>
+  <name>pharmacy</name>
+  <description>Your Health, Our Health... This healthcare pharmacy application.</description>
 
   <properties>
     <java.version>17</java.version>
